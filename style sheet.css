@@ -1,0 +1,261 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    line-height: 1.6;
+}
+
+body {
+
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #444;
+    margin-top: 20px;
+}
+
+h3 {
+    color: #555;
+    margin-top: 15px;
+}
+
+/* Paragraphs */
+p {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Links */
+a {
+    color: #6a0dad;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Lists */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin: 5px 0;
+}
+
+/* Images */
+img {
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+/* Audio player */
+audio {
+    margin-top: 10px;
+}
+
+/* Buttons (if you add forms later) */
+button {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #5a0099;
+}
+
+/* Form inputs */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Horizontal line (episodes separation) */
+hr {
+    margin: 30px 0;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+ body {
+            font-family: Arial;
+            background-color: #f5f0eb;
+            padding: 20px;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        h1 {
+            background-color: #6b3f2a;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: background-color 0.3s ease, letter-spacing 0.3s ease;
+        }
+
+        h1:hover {
+            background-color: #a0522d;
+            letter-spacing: 3px;
+            cursor: default;
+        }
+
+        h2 {
+            color: #6b3f2a;
+            border-bottom: 2px solid #6b3f2a;
+            padding-bottom: 5px;
+            transition: color 0.3s ease, padding-left 0.3s ease;
+        }
+
+        h2:hover {
+            color: #a0522d;
+            padding-left: 10px;
+            cursor: default;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-left: 6px solid #6b3f2a;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 20px 0;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 4px 6px 16px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            background-color: #6b3f2a;
+            color: white;
+            padding: 8px 14px;
+            margin: -15px -20px 15px -20px;
+            border-radius: 6px 6px 0 0;
+            transition: background-color 0.3s ease, letter-spacing 0.3s ease;
+        }
+
+        .card h3:hover {
+            background-color: #a0522d;
+            letter-spacing: 1px;
+            cursor: default;
+        }
+
+        .card ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .card p {
+            margin: 8px 0;
+            color: #555;
+            font-style: italic;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #6b3f2a;
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #a0522d;
+            text-decoration: underline;
+        }
+<style>
+        body {
+            font-family: Arial;
+            background-color: #f5f0eb;
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        h2.episode-title {
+            background-color: #6b3f2a;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-left: 6px solid #6b3f2a;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 20px 0;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            background-color: #6b3f2a;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 6px;
+            margin: -15px -20px 15px -20px;
+            border-radius: 6px 6px 0 0;
+        }
+
+        .card ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .card p {
+            margin: 8px 0;
+        }
+
+        blockquote {
+            font-style: italic;
+            color: #555;
+            border-left: 4px solid #c9a07a;
+            margin: 10px 0;
+            padding-left: 12px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #6b3f2a;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
